@@ -1,0 +1,8 @@
+db.sqlite3
+.env
+*venv
+logs/*
+*.log
+static
+staticfiles
+*__pycache__
